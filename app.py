@@ -27,8 +27,9 @@ COLUMNS = [
 VEHICLES = ["Punch", "Nexon", "Altroz", "Other"]
 MATERIALS = ["HDPE", "PA12", "PP", "Steel", "FKM", "Nylon", "Other"]
 CATEGORIES = [
-    "Fuel Tank", "Canister", "Fuel Line",
-    "Bracket", "Connector", "Other"
+    "Fuel Tank", "Fuel Cap", "Filler Hose", "Breather Hose", "Fuel Delivery Module", "Gasket", "Delivery Line - Tank to UB", "Delivery Line - UB to Rail", "Vapour Line - Tank to Canister",
+    "Canister", "Vapour Line - PV to IM",
+    "Bracket Assy", "Purge Circuit","Purge Valve", "Other"
 ]
 STATUSES = ["Draft", "Under Review", "Pending", "Released"]
 
